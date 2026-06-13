@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "79609197940",
+    "firebase_url": "https://smart-life-b5de2-default-rtdb.firebaseio.com",
+    "project_id": "smart-life-b5de2",
+    "storage_bucket": "smart-life-b5de2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79609197940:android:75012dc70cf545db8ce821",
+        "android_client_info": {
+          "package_name": "com.aistudio.nexmeet.mznxb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfEvGnpUTrSp7r1c8l9wl2ZXY-c6kgcl4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

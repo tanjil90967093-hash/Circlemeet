@@ -1,0 +1,9 @@
+{
+  "name": "CircleMeet",
+  "description": "CircleMeet Video Conferencing",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
