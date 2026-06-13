@@ -1,11 +1,12 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.google.services)
 }
 
 android {
-    namespace = "com.Circle"
-    compileSdk = 36
+    namespace = "com.example"
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.aistudio.circlemeet.xyzqwe"
@@ -48,10 +49,17 @@ dependencies {
     implementation(libs.androidx.compose.material.icons.extended)
 
     implementation(platform(libs.firebase.bom))
-    // we use plain string for firestore to avoid resolution issues if it was bad in old toml
     implementation("com.google.firebase:firebase-auth")
     implementation("com.google.firebase:firebase-firestore")
+    implementation(libs.play.services.auth)
     implementation(libs.coil.compose)
+
+    // CameraX and Accompanist permissions
+    implementation(libs.androidx.camera.camera2)
+    implementation(libs.androidx.camera.lifecycle)
+    implementation(libs.androidx.camera.view)
+    implementation(libs.androidx.camera.core)
+    implementation(libs.accompanist.permissions)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
